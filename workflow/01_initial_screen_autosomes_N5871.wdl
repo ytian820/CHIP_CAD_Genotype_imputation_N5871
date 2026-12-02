@@ -79,6 +79,6 @@ task ScreenAutosomalVcf {
         docker: "ytian820/chip_cad_genotype:1.0.0"
         cpu: 1
         memory: "4 GB"
-        disks: "local-disk 20 SSD"
+        disks: "local-disk 50 SSD"
     }
 }
