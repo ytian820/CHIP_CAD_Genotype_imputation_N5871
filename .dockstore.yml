@@ -1,0 +1,6 @@
+version: 1.2
+workflows:
+  - name: initial_screen_autosomes_N5871
+    subclass: WDL
+    primaryDescriptorPath: /workflow/01_initial_screen_autosomes_N5871.wdl
+    topic: Screen GRCh37 sub-cohort VCFs for autosomal biallelic SNPs and retain samples from a keep list.
