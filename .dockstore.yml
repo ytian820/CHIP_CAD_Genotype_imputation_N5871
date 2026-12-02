@@ -16,3 +16,7 @@ workflows:
     subclass: WDL
     primaryDescriptorPath: /workflow/04_autosome_variant_coarse_filtering_N5871.wdl
     topic: Filter GRCh37 autosomal cohort variants with missingness above 5%; retain all input samples.
+  - name: sample_call_rate_and_relatedness_N5871
+    subclass: WDL
+    primaryDescriptorPath: /workflow/05a_sample_call_rate_and_relatedness_N5871.wdl
+    topic: Report sample missingness and KING related pairs with suggested exclusion lists; retain all input samples.
