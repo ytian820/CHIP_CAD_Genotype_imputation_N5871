@@ -12,3 +12,7 @@ workflows:
     subclass: WDL
     primaryDescriptorPath: /workflow/03_merge_N5871_cohort.wdl
     topic: Merge screened GRCh37 sub-cohort VCFs separately for N5871 autosomes and chromosome X.
+  - name: autosome_variant_coarse_filtering_N5871
+    subclass: WDL
+    primaryDescriptorPath: /workflow/04_autosome_variant_coarse_filtering_N5871.wdl
+    topic: Filter GRCh37 autosomal cohort variants with missingness above 5%; retain all input samples.
