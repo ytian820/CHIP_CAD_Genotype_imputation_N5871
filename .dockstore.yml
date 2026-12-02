@@ -8,3 +8,7 @@ workflows:
     subclass: WDL
     primaryDescriptorPath: /workflow/02_initial_screen_chrX_N5871.wdl
     topic: Screen GRCh37 sub-cohort VCFs for chromosome X biallelic SNPs and retain samples from a keep list.
+  - name: merge_N5871_cohort
+    subclass: WDL
+    primaryDescriptorPath: /workflow/03_merge_N5871_cohort.wdl
+    topic: Merge screened GRCh37 sub-cohort VCFs separately for N5871 autosomes and chromosome X.
