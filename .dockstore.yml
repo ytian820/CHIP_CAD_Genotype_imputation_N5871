@@ -24,3 +24,7 @@ workflows:
     subclass: WDL
     primaryDescriptorPath: /workflow/05a_sample_call_rate_and_relatedness_N5871.wdl
     topic: Report sample missingness and KING related pairs with suggested exclusion lists; retain all input samples.
+  - name: ancestry_1kg_projection_N5871
+    subclass: WDL
+    primaryDescriptorPath: /workflow/05b_ancestry_1kg_projection_N5871.wdl
+    topic: Build 1KG reference PCA axes and project N5871 cohort samples onto them.
