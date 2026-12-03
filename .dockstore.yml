@@ -40,3 +40,7 @@ workflows:
     subclass: WDL
     primaryDescriptorPath: /workflow/05e_infer_sex_N5871.wdl
     topic: Infer sample sex from GRCh37 non-PAR chromosome X for manual review without removing samples.
+  - name: combine_qc_samples_N5871
+    subclass: WDL
+    primaryDescriptorPath: /workflow/05f_combine_qc_samples_N5871.wdl
+    topic: Combine missingness, heterozygosity and reviewed sex-discrepancy lists into unique sample ID pairs.
