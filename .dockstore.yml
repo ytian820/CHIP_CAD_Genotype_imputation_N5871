@@ -28,3 +28,7 @@ workflows:
     subclass: WDL
     primaryDescriptorPath: /workflow/05b_ancestry_1kg_projection_N5871.wdl
     topic: Build 1KG reference PCA axes and project N5871 cohort samples onto them.
+  - name: ancestry_assignment_N5871
+    subclass: WDL
+    primaryDescriptorPath: /workflow/05c_ancestry_assignment_N5871.wdl
+    topic: Assign 1KG super-population labels from projected PCs using a random forest.
