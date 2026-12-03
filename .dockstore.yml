@@ -32,3 +32,7 @@ workflows:
     subclass: WDL
     primaryDescriptorPath: /workflow/05c_ancestry_assignment_N5871.wdl
     topic: Assign 1KG super-population labels from projected PCs using a random forest.
+  - name: analyze_heterozygosity_N5871
+    subclass: WDL
+    primaryDescriptorPath: /workflow/05d_analyze_heterozygosity_N5871.wdl
+    topic: Flag autosomal heterozygosity outliers within predicted ancestry groups without removing samples.
