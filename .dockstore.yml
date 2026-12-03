@@ -48,3 +48,7 @@ workflows:
     subclass: WDL
     primaryDescriptorPath: /workflow/06a_autosome_variant_qc_N5871.wdl
     topic: Filter autosomal variants using QC statistics excluding the reviewed sample list while retaining all input samples.
+  - name: sexchromosome_variant_qc_N5871
+    subclass: WDL
+    primaryDescriptorPath: /workflow/06b_sexchromosome_variant_qc_N5871.wdl
+    topic: Update sample sex and filter GRCh37 chrX variants while retaining all input samples.
