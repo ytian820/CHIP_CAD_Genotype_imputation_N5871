@@ -52,3 +52,7 @@ workflows:
     subclass: WDL
     primaryDescriptorPath: /workflow/06b_sexchromosome_variant_qc_N5871.wdl
     topic: Update sample sex and filter GRCh37 chrX variants while retaining all input samples.
+  - name: prepare_imputation_N5871
+    subclass: WDL
+    primaryDescriptorPath: /workflow/07_prepare_imputation_N5871.wdl
+    topic: Export per-chromosome GRCh37 VCFs and indexes with reference allele checks for imputation.
