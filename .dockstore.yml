@@ -1,5 +1,9 @@
 version: 1.2
 workflows:
+  - name: prepare_1kg_reference_data_N5871
+    subclass: WDL
+    primaryDescriptorPath: /workflow/prepare_1kg_reference_data_N5871.wdl
+    topic: Prepare the public 1KG Phase 3 GRCh37 reference files for ancestry projection.
   - name: initial_screen_autosomes_N5871
     subclass: WDL
     primaryDescriptorPath: /workflow/01_initial_screen_autosomes_N5871.wdl
