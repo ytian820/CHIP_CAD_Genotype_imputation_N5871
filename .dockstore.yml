@@ -36,3 +36,7 @@ workflows:
     subclass: WDL
     primaryDescriptorPath: /workflow/05d_analyze_heterozygosity_N5871.wdl
     topic: Flag autosomal heterozygosity outliers within predicted ancestry groups without removing samples.
+  - name: infer_sex_N5871
+    subclass: WDL
+    primaryDescriptorPath: /workflow/05e_infer_sex_N5871.wdl
+    topic: Infer sample sex from GRCh37 non-PAR chromosome X for manual review without removing samples.
