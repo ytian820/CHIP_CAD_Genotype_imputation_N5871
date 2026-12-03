@@ -44,3 +44,7 @@ workflows:
     subclass: WDL
     primaryDescriptorPath: /workflow/05f_combine_qc_samples_N5871.wdl
     topic: Combine missingness, heterozygosity and reviewed sex-discrepancy lists into unique sample ID pairs.
+  - name: autosome_variant_qc_N5871
+    subclass: WDL
+    primaryDescriptorPath: /workflow/06a_autosome_variant_qc_N5871.wdl
+    topic: Filter autosomal variants using QC statistics excluding the reviewed sample list while retaining all input samples.
